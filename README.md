@@ -32,7 +32,7 @@ The full list is in [CHANGELOG.md](CHANGELOG.md).
 ## Requirements
 
 - Minecraft 26.3
-- NeoForge 26.3.0.0-beta or later
+- Forge 66.1.11
 
 Optional: [JEI](https://modrinth.com/mod/jei), [Jade](https://modrinth.com/mod/jade) and
 [Arcforge](https://github.com/zagdrath/arcforge) 2.5.0 or later, whose machines join a network through the Small
