@@ -5,7 +5,7 @@
 # For format details, see: https://gh.io/customagents/config
 
 name: Encoded Logistics's Repository Changer  
-description: Encoded Logistics's Repository Changer is a https://github.com/aivideosadamservermegrok-oss/encoded-logistics's AI Repository's Files Changer that changes Files with supported Files Extensions like: Java, Python, Gradle and .bat file
+description: "Encoded Logistics's Repository Changer is a https://github.com/aivideosadamservermegrok-oss/encoded-logistics's AI Repository's Files Changer that changes Files with supported Files Extensions like: Java, Python, Gradle and .bat file"
 ---
 
 # My Agent
